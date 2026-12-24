@@ -35,6 +35,8 @@ To check, I kept the same scene and changed only the sentence. The simulation ru
 | Changed: pick up the milk | 2/3 |
 | Original, in Turkish | 0/3 |
 
+**[Watch the 12 videos](https://drive.google.com/drive/folders/1GAwAKW50OUa7H6CMghI9hhYM-3WzR_TL?usp=sharing)**: `eval_obj0` (original), `experience/B_vide` (empty), `experience/C_echangee` (milk), `experience/D_turc` (Turkish).
+
 When I asked for the milk, the robot still took the soup. Without any sentence it failed. My reading: it needs a sentence that looks like the ones it was trained on, but it follows the scene it knows more than the object I name.
 
 ## Limits
